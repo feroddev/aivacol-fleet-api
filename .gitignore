@@ -1,3 +1,32 @@
-specs/
-.cursor/
+# dependencies
 node_modules/
+
+# build
+dist/
+build/
+
+# tests
+coverage/
+
+# env
+.env
+.env.*
+!.env.example
+
+# logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.cursor/
+
+# misc
+*.tsbuildinfo
