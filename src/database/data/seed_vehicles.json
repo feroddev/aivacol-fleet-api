@@ -1,0 +1,26 @@
+[
+  {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "license_plate": "AIV1C01",
+    "chassis": "9BRBLWHE1P0000001",
+    "renavam": "12345678901",
+    "year": 2024
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Delivery",
+    "license_plate": "AIV2C02",
+    "chassis": "9BWZZZ377VT000002",
+    "renavam": "12345678902",
+    "year": 2023
+  },
+  {
+    "brand": "Ford",
+    "model": "Ranger",
+    "license_plate": "AIV3C03",
+    "chassis": "8AFER13P0NJ000003",
+    "renavam": "12345678903",
+    "year": 2022
+  }
+]
